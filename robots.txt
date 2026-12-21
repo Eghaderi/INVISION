@@ -1,0 +1,6 @@
+# Ask search engines not to crawl this site.
+# Note: this file only takes effect when the site is served from the root of a domain
+# (a custom domain or an <account>.github.io site). The noindex tag in index.html
+# covers every setup.
+User-agent: *
+Disallow: /
